@@ -6,13 +6,13 @@ on:
   workflow_dispatch:
     inputs:
       ccr-tag:
-        default: 2.19.4.0
+        default: 2.19.6.0
         description: cross-cluster-replication tag or branch to apply patches to
         required: true
         type: string
 
       tag:
-        default: 2.19.4.0-patched
+        default: 2.19.6.0-patched
         description: Tag name to tag the build and attach artifacts
         required: true
         type: string
